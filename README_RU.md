@@ -6,6 +6,21 @@
 
 Перетащите `.jar` мода в окно, выберите языки, нажмите одну кнопку. Нейросеть на вашем компьютере переведёт тексты и соберёт новый файл мода или ресурс-пак. Оригинальный мод не изменяется.
 
+## ⬇️ Скачать версию 3.0.0
+
+Нажмите ссылку для своей системы, и загрузка начнётся.
+
+| Ваша система | Скачать |
+|---|---|
+| **Windows** 10 / 11 | **[⬇️ Установщик Windows (.exe, 38 МБ)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Windows-Setup.exe)** · [без установки (.zip, 51 МБ)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Windows-portable.zip) |
+| **Linux** x86_64, Ubuntu 22.04 или новее | **[⬇️ Linux (.tar.gz, 83 МБ)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Linux-x86_64.tar.gz)** |
+| **macOS** на Apple Silicon (M1 и новее) | **[⬇️ macOS Apple Silicon (.zip, 38 МБ)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-macOS-AppleSilicon.zip)** |
+| **macOS** на Intel | **[⬇️ macOS Intel (.zip, 41 МБ)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-macOS-Intel.zip)** |
+
+Зелёная кнопка **Code** и архивы «Source code» программу **не** содержат. [Контрольные суммы](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/SHA256SUMS.txt) · [Все версии](https://github.com/BerserkStoPudovo/Localization-Manager/releases)
+
+Сборки не подписаны платным сертификатом, поэтому система предупредит при первом запуске. Сначала сверьте SHA-256 скачанного файла со строкой в `SHA256SUMS.txt`.
+
 ## Возможности
 
 - Переводит языковые файлы и стандартные книги Patchouli.
@@ -13,9 +28,7 @@
 - Локальные модели, включая **Hy-MT3** от Tencent (102 языка; программа предлагает 20 из них, которые есть в Minecraft).
 - В расширенном режиме: редактор, глоссарий, память переводов, проверка качества и предложения улучшений. Ручные правки не перезаписываются.
 
-## Скачать и установить
-
-Файлы лежат на странице [последнего релиза](https://github.com/BerserkStoPudovo/Localization-Manager/releases/latest). Сборки не подписаны платным сертификатом, поэтому система предупредит при первом запуске. Сначала сверьте SHA-256 скачанного файла со строкой в `SHA256SUMS.txt`.
+## Установить
 
 ### Windows
 

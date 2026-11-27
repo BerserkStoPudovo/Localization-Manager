@@ -6,6 +6,21 @@
 
 Drop a mod `.jar` into the window, pick the languages, press one button. A neural network running on your computer translates the texts and builds a new mod file or a resource pack. The original mod is never changed.
 
+## ⬇️ Download version 3.0.0
+
+Click the link for your system, and the download starts.
+
+| Your system | Download |
+|---|---|
+| **Windows** 10 / 11 | **[⬇️ Windows installer (.exe, 38 MB)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Windows-Setup.exe)** · [without installation (.zip, 51 MB)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Windows-portable.zip) |
+| **Linux** x86_64, Ubuntu 22.04 or newer | **[⬇️ Linux (.tar.gz, 83 MB)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-Linux-x86_64.tar.gz)** |
+| **macOS** with Apple Silicon (M1 and newer) | **[⬇️ macOS Apple Silicon (.zip, 38 MB)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-macOS-AppleSilicon.zip)** |
+| **macOS** with Intel | **[⬇️ macOS Intel (.zip, 41 MB)](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/LocalizationManager-3.0.0-macOS-Intel.zip)** |
+
+The green **Code** button and the "Source code" archives do **not** contain the program. [Checksums](https://github.com/BerserkStoPudovo/Localization-Manager/releases/download/v3.0.0/SHA256SUMS.txt) · [All versions](https://github.com/BerserkStoPudovo/Localization-Manager/releases)
+
+The builds are not code-signed, so your system will warn you the first time. Check the download first: its SHA-256 must match the line in `SHA256SUMS.txt`.
+
 ## Features
 
 - Translates language files and standard Patchouli guide books.
@@ -13,19 +28,6 @@ Drop a mod `.jar` into the window, pick the languages, press one button. A neura
 - Local models, including Tencent **Hy-MT3**.
 - Editor, glossary, translation memory, quality checks and improvement suggestions in Advanced mode. Your manual edits are never overwritten.
 - Hardened against hostile mod files and tampered downloads — see [SECURITY.md](SECURITY.md).
-
-## Download
-
-Get the file for your system from the [latest release](https://github.com/BerserkStoPudovo/Localization-Manager/releases/latest):
-
-| System | File |
-|---|---|
-| Windows 10/11, 64-bit | `LocalizationManager-…-Windows-Setup.exe` (or `…-Windows-portable.zip`) |
-| Linux x86_64 (Ubuntu 22.04 or newer) | `LocalizationManager-…-Linux-x86_64.tar.gz` |
-| macOS, Apple Silicon (M1 and newer) | `LocalizationManager-…-macOS-AppleSilicon.zip` |
-| macOS, Intel | `LocalizationManager-…-macOS-Intel.zip` |
-
-The builds are not code-signed, so your system will warn you the first time. Check the download first: its SHA-256 must match the line in `SHA256SUMS.txt`.
 
 ## Install
 
