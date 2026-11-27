@@ -1,0 +1,39 @@
+Localization Manager Freeware License, version 1.0
+
+Copyright (c) 2026 BerserkStoPudovo. All rights reserved.
+
+1. What you may do, free of charge
+   a. Download, install and use the software for any purpose, personal or commercial.
+   b. Share unmodified copies of the official releases, free of charge, keeping this
+      license with them.
+
+2. What you may not do without prior written permission from the copyright holder
+   a. Modify, decompile or reverse engineer the software, or create works derived
+      from it, except where the law or section 4 allows it.
+   b. Distribute modified versions.
+   c. Sell the software or charge for access to it.
+   d. Present a build as an official release when it is not one.
+   e. Remove or alter this license or the copyright notice.
+
+3. Your translations
+   The copyright holder claims no rights in files you translate with the software.
+   Mods and their texts belong to their authors. Check a mod's license before you
+   share a localized copy of it.
+
+4. Third-party components
+   The software uses components listed in THIRD_PARTY.md. Each stays under its own
+   license, and nothing here limits any right that license gives you. In particular,
+   for the Qt and PySide6 libraries (LGPL version 3) you may replace those libraries
+   with your own versions and reverse engineer the software as far as needed to debug
+   such modifications.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. MACHINE TRANSLATIONS CAN BE WRONG.
+
+6. Limitation of liability
+   TO THE EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+The rights under section 1 end if you break section 2.
